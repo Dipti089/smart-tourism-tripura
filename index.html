@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Tourism Tripura</title>
+  <meta name="description" content="Predict crowds, plan better, explore more, discover underrated places in Northeast India.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/"><span class="brand-mark"></span>Smart Tourism <em>Tripura</em></a>
+    <nav id="nav">
+      <a href="#/" data-p="">Home</a>
+      <a href="#/explore" data-p="explore">Explore</a>
+      <a href="#/hiking" data-p="hiking">Hiking</a>
+      <a href="#/plan" data-p="plan">Plan a trip</a>
+      <a href="#/trips" data-p="trips">My trips</a>
+      <a href="#/admin" data-p="admin">Admin</a>
+    </nav>
+    <label class="sim" title="Demo: pretend today is a festival weekend to see how crowds and plans change">
+      <input type="checkbox" id="simToggle"> <span>Simulate festival weekend</span>
+    </label>
+  </header>
+
+  <div id="simBanner" class="sim-banner" hidden>Demo mode: crowd levels are calculated as if it were a festival weekend.</div>
+  <main id="app"></main>
+  <footer class="foot">
+    Major Project ECE2027G05 &middot; Techno College of Engineering Agartala &middot; Sample data for demonstration. Verify timings and fees with official sources.
+  </footer>
+  <div id="modal" class="modal" hidden></div>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/more_places.js"></script>
+  <script src="js/crowd.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/features.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
