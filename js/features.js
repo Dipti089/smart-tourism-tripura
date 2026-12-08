@@ -213,7 +213,7 @@ function pageHiking() {
       <div class="meta"><span class="badge hl-${p.hike.level.toLowerCase()}">${esc(p.hike.level)}</span> <span>about ${esc(p.hike.hours)} h</span> <span>&middot; ${esc(loc(p).district)}</span></div>
       <p><b>Trail:</b> ${esc(p.hike.trail)}</p><p><b>Best time:</b> ${esc(p.hike.bestTime)}</p><p class="muted">${esc(p.hike.note)}</p>
       <button class="btn sm" type="button" data-hadd="${p.id}">Add to plan</button> <a class="btn sm ghost" target="_blank" rel="noopener" href="${gmapsUrl(p)}">Navigate</a></div></div>`).join("")}</div>`
-      : '<div class="empty">No hiking places match these filters yet. More trails will be added in Semester 8 for the whole Northeast.</div>'}
+      : '<div class="empty">No hiking places match these filters yet. More trails will be added in soon for the whole Northeast.</div>'}
   </div>`;
 }
 function afterHiking() {

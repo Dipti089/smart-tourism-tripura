@@ -152,17 +152,7 @@ PLACES.push(
     howToReach: "About 116 km from Agartala, 7 km from Jolaibari. Taxi recommended.",
     tips: "Combine with Pilak. Book stays in advance through Tripura Tourism."
   },
-  {
-    id: "maitri-setu", name: "Maitri Setu (Indo-Bangladesh Maitri Bridge)", district: "South Tripura (Sabroom)",
-    category: "Leisure", art: "bridge", lat: 22.9975, lng: 91.7237, underrated: true,
-    popularity: 0.3, peakHour: 11, spread: 3, open: "09:00", close: "16:00", duration: 60, // VERIFY hours
-    fee: "Free to view; entry beyond the checkpoint needs valid documents", bestSeason: "October to March",
-    tagline: "The bridge across the Feni river that links Tripura with Bangladesh.",
-    history: "Maitri Setu was inaugurated on 9 March 2021 over the Feni river at Sabroom, the southernmost town of Tripura. The bridge connects Sabroom with Ramgarh in Bangladesh and gives landlocked Northeast India a shorter route to the port of Chittagong. The structure is about 150 m long, and the full bridge with its approaches is about 1.9 km. It is both a trade route and an interesting border sight.",
-    highlights: ["Bridge over the Feni river", "Border view at Sabroom", "Trade link to Chittagong port", "Near Daityeswari Kali Temple and Ludhua Tea Estate"],
-    howToReach: "Sabroom is about 130 km from Agartala. Taxi or bus to Sabroom.",
-    tips: "It is a border area with security rules. Carry photo ID and follow instructions at the checkpoint."
-  },
+  
   {
     id: "ludhua-tea", name: "Ludhua Tea Estate", district: "South Tripura (Sabroom)",
     category: "Nature", art: "hills", lat: 23.0200, lng: 91.6900, underrated: true, // lat/lng VERIFY
@@ -237,7 +227,7 @@ PLACES.push(
     popularity: 0.1, peakHour: 11, spread: 3, open: "08:00", close: "16:00", duration: 90, // VERIFY hours
     fee: "Free", bestSeason: "Monsoon and just after (more water)", // VERIFY
     tagline: "A hidden waterfall in dense forest, with rainbows in the spray.",
-    history: "Dumala Waterfall is described as a hidden treasure of Tripura: water falls from a height into a calm pool, and sunlight on the spray makes rainbows. The surroundings are dense forest with trails for hikes and nature walks, and many birds. It is a peaceful spot for relaxing, away from crowds. TODO (project team): add the exact location, height and route after checking with local sources.",
+    history: "Dumala Waterfall is described as a hidden treasure of Tripura: water falls from a height into a calm pool, and sunlight on the spray makes rainbows. The surroundings are dense forest with trails for hikes and nature walks, and many birds. It is a peaceful spot for relaxing, away from crowds.",
     highlights: ["Waterfall with rainbows in the spray", "Forest trails for short hikes", "Bird watching", "Very quiet"],
     howToReach: "Ask locally for the latest route. TODO: add directions from Khowai town.",
     tips: "Wear shoes with good grip, rocks can be slippery. Go with a local guide if you are new to the area."
@@ -259,12 +249,7 @@ PLACES.push(
     tagline: "A forest waterfall reached on foot. 'Tuisoi' means a stream or small waterfall in Kok-Borok.",
     history: "This is a remote forest waterfall in Dhalai district, known mostly to local people and trekkers. TODO (project team): I could not find a reliable written source for its history, height or exact route. Ask the Dhalai tourism office or a local guide and add the details here.",
     highlights: ["Waterfall", "Forest trek", "Very quiet"], howToReach: "TODO: add where the trek starts and the distance on foot.", tips: "Take a local guide. Rocks are slippery." },
-  { id: "dalucherra", name: "Dalucherra", district: "Dhalai (Kamalpur)", category: "Nature", lat: 24.18, lng: 91.83, underrated: true, // VERIFY coordinates (Kamalpur area)
-    popularity: 0.1, peakHour: 10, spread: 3, open: "07:00", close: "17:00", duration: 90, fee: "Free", bestSeason: "October to March", // VERIFY
-    tagline: "A calm village and nature spot near Kamalpur.",
-    history: "Dalucherra (also written Daluchhera) is a village area in the Kamalpur region of Dhalai district. TODO (project team): I could not find what the tourist attraction here is. Say what it is known for (a stream, a view, a village) after asking locally.",
-    highlights: ["Village scenery", "Nature walks", "Near Kamalpur and its Kamaleswari Mandir"], howToReach: "Near Kamalpur, about 35 km from Ambassa and about 122 km from Agartala (Kamalpur distances). TODO: add the exact route.", tips: "Combine with Kamaleswari Mandir in Kamalpur." },
-
+  
   /* ---------- NORTH TRIPURA ---------- */
   { id: "sakhan-sunset-point", name: "Sakhan Sunset View Point", district: "North Tripura (Sakhan)", category: "Nature", lat: 24.00, lng: 92.27, underrated: true, // VERIFY coordinates
     popularity: 0.15, peakHour: 16.5, spread: 2, open: "09:00", close: "18:30", duration: 90, fee: "Free", bestSeason: "October to March", // VERIFY
@@ -292,7 +277,7 @@ PLACES.push(
     popularity: 0.25, peakHour: 10, spread: 3, open: "08:00", close: "17:00", duration: 90, fee: "Free", bestSeason: "October to March", // VERIFY
     tagline: "Green tea rows close to Agartala.",
     history: "Tripura grows tea in its low hills, and tea gardens are an important local industry. Lembucherra, in West Tripura close to Agartala, is one of the tea-growing areas. ",
-    highlights: ["Tea garden walk", "Photography", "Close to Agartala"], howToReach: "TODO: add directions from Agartala (road distance and bus or taxi).", tips: "Tea gardens are working areas, so ask permission before entering." },
+    highlights: ["Tea garden walk", "Photography", "Close to Agartala"], tips: "Tea gardens are working areas, so ask permission before entering." },
 
   /* ---------- KHOWAI (Dumala is already added, see note) ---------- */
   { id: "atharamura-waterfall", name: "Atharamura Waterfall", district: "Khowai (Atharamura)", category: "Nature", lat: 24.00, lng: 91.65, underrated: true, // VERIFY coordinates
@@ -333,21 +318,12 @@ PLACES.push(
 );
 PLACES.push(
   /* ---------- SOUTH TRIPURA ---------- */
-  { id: "srinagar-border-haat", name: "Srinagar Border Haat", district: "South Tripura (Sabroom)", category: "Leisure", lat: 23.08, lng: 91.70, underrated: true, // VERIFY coordinates
-    popularity: 0.2, peakHour: 11, spread: 2.5, open: "09:00", close: "15:00", duration: 90, fee: "Free", bestSeason: "October to March", // VERIFY hours and market day
-    tagline: "A border market where Indian and Bangladeshi traders sell side by side.",
-    about: "Srinagar Border Haat is at Poangbari in Sabroom sub-division and is reached from Belonia via Hrishyamukh. It is the oldest border haat established in Tripura. Visit on a market day to see Indian and Bangladeshi traders selling their goods side by side. TODO: add the market day(s) after checking locally.",
-    highlights: ["Oldest border haat in Tripura", "Indian and Bangladeshi traders", "Local products"], howToReach: "From Belonia via Hrishyamukh to Poangbari, Sabroom sub-division.", tips: "Go on a market day. Carry your ID card." },
   { id: "manubankul", name: "Manubankul and Mahamuni Pagoda", district: "South Tripura (Sabroom)", category: "Religious", lat: 23.10, lng: 91.62, underrated: true, // VERIFY coordinates
     popularity: 0.1, peakHour: 10, spread: 3, open: "07:00", close: "17:00", duration: 60, fee: "Free", bestSeason: "October to March", // VERIFY
     tagline: "A small Buddhist village with a pagoda, on a scenic drive from Udaipur.",
     about: "Manubankul is a village in Sabroom sub-division that is home to a Buddhist shrine, the Mahamuni Pagoda. The drive in from Udaipur is scenic. It is a small Buddhist community village rather than a busy tourist stop, so expect calm and quiet.",
     highlights: ["Mahamuni Pagoda", "Buddhist community village", "Scenic drive from Udaipur"], howToReach: "By road from Udaipur through Sabroom sub-division.", tips: "Dress modestly and respect the shrine and villagers." },
-  { id: "hrishyamukh", name: "Hrishyamukh (Rishyamukh)", district: "South Tripura (Hrishyamukh)", category: "Heritage", lat: 23.35, lng: 91.52, underrated: true, // VERIFY coordinates
-    popularity: 0.1, peakHour: 10, spread: 3, open: "08:00", close: "17:00", duration: 60, fee: "Free", bestSeason: "October to March", // VERIFY
-    tagline: "A quiet village near Pilak where two bronze Buddha statues were found.",
-    about: "Hrishyamukh is a village near Pilak where two bronze Buddha statues were found. Most visitors stop at Pilak and miss this village. It is also on the road to Srinagar Border Haat, so you can combine the two.",
-    highlights: ["Bronze Buddha statues found here", "Near Pilak", "On the road to Srinagar Border Haat"], howToReach: "Near Pilak, on the Belonia road towards Srinagar.", tips: "Visit together with Pilak and the Srinagar Border Haat." },
+  
   { id: "bardosh-eco-park", name: "Bardosh Eco-Park", district: "South Tripura (Sabroom)", category: "Nature", lat: 23.05, lng: 91.68, underrated: true, // VERIFY coordinates and district
     popularity: 0.08, peakHour: 11, spread: 3, open: "09:00", close: "17:00", duration: 90, fee: "Free", bestSeason: "October to March", // VERIFY
     tagline: "A rarely visited eco-park, listed among the district's attractions.",
@@ -375,21 +351,13 @@ PLACES.push(
     tagline: "The cleanest village in Tripura, high in the Jampui Hills.",
     about: "Vanghmun is a remote village high in the Jampui Hills in North East India, notable for its cleanliness. It has earned a reputation as the cleanest village in Tripura. It is also the headquarters of the Jampui R.D. Block.",
     highlights: ["Cleanest village in Tripura", "Jampui Hills setting", "Cool weather"], howToReach: "By road from Dharmanagar or Kailashahar via Kanchanpur, then up into the hills.", tips: "Respect village rules. Do not litter and ask before photographing people." },
-  { id: "bongshul-viewpoint", name: "Bongshul View Point", district: "North Tripura (Jampui Hills)", category: "Nature", lat: 24.00, lng: 92.27, underrated: true, // VERIFY coordinates
-    popularity: 0.08, peakHour: 9, spread: 3, open: "06:00", close: "17:00", duration: 45, fee: "Free", bestSeason: "October to February", // VERIFY
-    tagline: "A quiet hill viewpoint in North Tripura.",
-    about: "Bongshul View Point is a quiet viewpoint in North Tripura with hill views. TODO (project team): I could not find a reliable source with more details. Add the exact location and what can be seen from here.",
-    highlights: ["Hill views", "Quiet"], howToReach: "TODO: add directions.", tips: "Go in the morning." },
+  
   { id: "vomthat-waterfall", name: "Vomthat Waterfall", district: "North Tripura (Jampui Hills)", category: "Nature", lat: 24.00, lng: 92.25, underrated: true, // VERIFY coordinates
     popularity: 0.08, peakHour: 10, spread: 3, open: "07:00", close: "16:00", duration: 90, fee: "Free", bestSeason: "Monsoon and just after", // VERIFY
     tagline: "A hill waterfall in North Tripura.",
     about: "Vomthat Waterfall is a waterfall in North Tripura. TODO (project team): I could not find a reliable source with the exact location, height or route. Add the details after checking locally.",
     highlights: ["Waterfall", "Hill surroundings"], howToReach: "TODO: add directions.", tips: "Rocks are slippery. Take a local guide." },
-  { id: "shermuntilla-viewpoint", name: "Shermuntilla Viewpoint", district: "North Tripura (Shermuntilla)", category: "Nature", lat: 24.25, lng: 92.10, underrated: true, // VERIFY coordinates
-    popularity: 0.08, peakHour: 9, spread: 3, open: "06:00", close: "17:00", duration: 60, fee: "Free", bestSeason: "October to March", // VERIFY
-    tagline: "A hilltop viewpoint in North Tripura.",
-    about: "Shermuntilla Viewpoint is a hilltop viewpoint in North Tripura. TODO (project team): I could not find a reliable source with more details. Add the exact location and views.",
-    highlights: ["Hilltop views", "Quiet"], howToReach: "TODO: add directions.", tips: "Go in the morning." },
+  
   { id: "jampui-sunset-point", name: "Jampui Hill Sunset Point", district: "North Tripura (Jampui Hills)", category: "Nature", lat: 24.00, lng: 92.27, underrated: false, // VERIFY coordinates
     popularity: 0.2, peakHour: 16.5, spread: 2, open: "09:00", close: "18:30", duration: 75, fee: "Free", bestSeason: "October to February", // VERIFY
     tagline: "Watch the sun set from the Jampui Hills.",
@@ -402,11 +370,6 @@ PLACES.push(
     highlights: ["Jampui Hills village", "Mizo community culture"], howToReach: "By road in the Jampui Hills, between Vanghmun and Sabual.", tips: "Respect local customs." },
 
   /* ---------- UNAKOTI ---------- */
-  { id: "bor-mon", name: "Bor Mon (Big Mountain)", district: "Unakoti (Kailashahar)", category: "Nature", lat: 24.33, lng: 92.02, underrated: true, // VERIFY coordinates
-    popularity: 0.08, peakHour: 9, spread: 3, open: "06:00", close: "17:00", duration: 120, fee: "Free", bestSeason: "October to March", // VERIFY
-    tagline: "A big hill in Unakoti district.",
-    about: "Bor Mon is a large hill (the name means 'big mountain') in Unakoti district. TODO (project team): I could not find a reliable source with more details. Add the exact location, height and viewpoint details.",
-    highlights: ["Hill views", "Quiet nature"], howToReach: "TODO: add directions from Kailashahar.", tips: "Start early and carry water." },
   { id: "tirupati-sringeri-temple", name: "Tirupati Sringeri Temple (Dulugaon)", district: "Unakoti (Dulugaon)", category: "Religious", lat: 24.20, lng: 92.00, underrated: true, // VERIFY coordinates
     popularity: 0.15, peakHour: 10, spread: 3, open: "06:00", close: "18:00", duration: 60, fee: "Free", bestSeason: "October to March", // VERIFY
     tagline: "A temple at Dulugaon in Unakoti district.",
@@ -425,11 +388,7 @@ PLACES.push(
 );
 PLACES.push(
   /* ---------- DHALAI ---------- */
-  { id: "tirthamukh", name: "Tirthamukh", district: "Dhalai (Gandacherra)", category: "Religious", lat: 23.85, lng: 91.75, underrated: true, // VERIFY coordinates
-    popularity: 0.3, peakHour: 11, spread: 3, open: "06:00", close: "17:00", duration: 90, fee: "Free", bestSeason: "Mid-January fair, and October to March", // VERIFY
-    tagline: "A river-confluence pilgrimage spot, famous for its Poush Sankranti fair.",
-    about: "Tirthamukh is a religious destination near the meeting point of rivers, close to Dumboor in Dhalai district. Every year, around Poush Sankranti in mid-January, a large fair is held here. Pilgrims and local families, including many from tribal communities, come to take a holy dip and to enjoy the stalls and cultural programmes. Outside the fair season it is a peaceful riverside spot surrounded by green hills. TODO: add the exact date of the fair each year.",
-    highlights: ["Poush Sankranti fair", "Holy dip at the river", "Green hill surroundings", "Near Dumboor Lake"], howToReach: "Near Gandacherra in Dhalai district. TODO: add the road route from Agartala.", tips: "The fair is very crowded, so go early in the day. Take your own water." },
+  
   { id: "narikel-kunja", name: "Narikel Kunja (Dumboor Lake)", district: "Dhalai (Dumboor)", category: "Nature", lat: 23.83, lng: 91.78, underrated: false, // VERIFY coordinates
     popularity: 0.35, peakHour: 12, spread: 3, open: "08:00", close: "16:30", duration: 90, fee: "Boat ticket (check locally)", bestSeason: "October to March", // VERIFY
     tagline: "A coconut-tree island in the middle of Dumboor Lake.",
@@ -442,11 +401,7 @@ PLACES.push(
     highlights: ["Shiva legend of the hills", "Forested hill scenery", "Near Longtarai Viewpoint"], howToReach: "In Longtharai Valley subdivision, Dhalai. TODO: add the route from Ambassa.", tips: "Dress modestly and go in the morning." },
 
   /* ---------- GOMATI ---------- */
-  { id: "chabimura", name: "Chabimura (Debtamura rock carvings)", district: "Gomati (Amarpur)", category: "Heritage", lat: 23.52, lng: 91.67, underrated: false, // VERIFY coordinates
-    popularity: 0.4, peakHour: 11, spread: 3, open: "08:00", close: "15:30", duration: 150, fee: "Boat ticket (check locally)", bestSeason: "October to March", // VERIFY
-    tagline: "Giant rock carvings of Hindu deities on cliffs above the Gomati river.",
-    about: "Chabimura is famous for its ancient rock carvings of Hindu deities, cut into the steep hill walls along the Gomati river near Amarpur. The carvings show gods such as Durga, Shiva and Vishnu, and look best when seen from the water. Visitors travel by boat along the river, passing forest-covered hills on both sides. It is one of the most unusual sightseeing trips in Tripura and is often compared with the carvings of Unakoti.",
-    highlights: ["Huge rock-cut deity carvings", "Boat trip on the Gomati", "Forested river gorge", "Quiet and scenic"], howToReach: "Boat from Amarpur on the Gomati river. TODO: add the boat point and trip time.", tips: "Go in the morning. Wear shoes with grip and carry water. Boat service can stop in the monsoon." },
+  
   { id: "bhubaneswari-temple", name: "Bhubaneswari Temple", district: "Gomati (Udaipur)", category: "Religious", lat: 23.53, lng: 91.49, underrated: false, // VERIFY coordinates
     popularity: 0.35, peakHour: 10, spread: 3, open: "06:00", close: "18:00", duration: 60, fee: "Free", bestSeason: "October to March", // VERIFY
     tagline: "A royal-era temple on the bank of the Gomati river at Udaipur.",
@@ -477,17 +432,12 @@ PLACES.push(
     tagline: "The large lake beside Tripura Sundari Temple, known for its fish and turtles.",
     about: "Kalyan Sagar is the big lake just beside Tripura Sundari Temple (Matabari). It is a sacred water body in the temple complex, where visitors feed the fish and turtles and sit on the banks. The lake is believed to have been dug in the royal period and adds a calm, scenic setting to the busy temple visit. It is usually visited together with the temple and is very crowded on festival days.",
     highlights: ["Beside Matabari", "Fish and turtles", "Peaceful lake view", "Sacred water body"], howToReach: "Next to Tripura Sundari Temple, Matabari, Udaipur.", tips: "Visit early to avoid festival crowds." },
-  { id: "mahadev-dighi", name: "Mahadev Dighi", district: "Gomati (Udaipur)", category: "Heritage", lat: 23.53, lng: 91.49, underrated: true, // VERIFY coordinates
-    popularity: 0.1, peakHour: 16, spread: 3, open: "06:00", close: "18:30", duration: 30, fee: "Free", bestSeason: "October to March", // VERIFY
-    tagline: "An old temple-side tank in Udaipur.",
-    about: "Mahadev Dighi is one of the old water tanks of Udaipur and is associated with a Shiva (Mahadev) temple nearby, which is the reason for its name. Like the other dighis of the town, it is a quiet spot used by locals for walks and rituals. TODO: add the exact history and temple details after checking locally.",
-    highlights: ["Old water tank", "Shiva temple link", "Quiet"], howToReach: "In Udaipur town. TODO: add the exact spot.", tips: "Visit on a short walk between other Udaipur sights." },
-
+  
   /* ---------- KHOWAI ---------- */
   { id: "banabithi-eco-park", name: "Banabithi Eco Park", district: "Khowai (Khowai)", category: "Nature", lat: 24.07, lng: 91.60, underrated: true, // VERIFY coordinates
     popularity: 0.1, peakHour: 12, spread: 3, open: "09:00", close: "17:00", duration: 90, fee: "Free or small ticket (check locally)", bestSeason: "October to March", // VERIFY
     tagline: "A green park listed among Khowai's local attractions.",
-    about: "Banabithi is a local tourist spot listed among the attractions of Khowai district. It is an eco-park style place for walks and relaxing among trees, popular mostly with local families. TODO (project team): I could not find a reliable source with more details. Add the exact location, facilities and entry rules after checking locally.",
+    about: "Banabithi is a local tourist spot listed among the attractions of Khowai district. It is an eco-park style place for walks and relaxing among trees, popular mostly with local families.",
     highlights: ["Green park", "Family outing", "Quiet"], howToReach: "In or near Khowai town. TODO: add directions.", tips: "Ask locally for exact timings." },
 
   /* ---------- SEPAHIJALA ---------- */
@@ -581,13 +531,7 @@ PLACES.push(
     tagline: "A scenic waterfall near Saikar village with views of the Kamalpur valley.",
     about: "Sania Reang Para Waterfall, also called a Tuisoi waterfall ('tuisoi' means a stream or small waterfall in Kok-Borok), lies near Saikar village in Dhalai district. It is known for its natural surroundings and for views over the Kamalpur valley. The village is a Reang community settlement, so the trip is also a chance to see local village life; please respect the villagers and their customs. TODO: add the exact route and the walking time after checking locally.",
     highlights: ["Waterfall", "Kamalpur valley views", "Reang village setting", "Offbeat"], howToReach: "Near Saikar village, close to Kamalpur in Dhalai. TODO: add the route.", tips: "Take a local guide and ask before taking photos of people." },
-  { id: "halhuli-waterfall", name: "Halhuli Waterfall", district: "Dhalai (Dhalai)", category: "Nature", lat: 23.95, lng: 91.85, underrated: true, // VERIFY coordinates and exact district area
-    popularity: 0.05, peakHour: 10, spread: 3, open: "07:00", close: "16:00", duration: 120, fee: "Free", bestSeason: "Monsoon and just after", // VERIFY
-    tagline: "A little-known waterfall recorded in Dhalai district.",
-    about: "Halhuli Waterfall is a waterfall recorded in Dhalai district in a water-resource database, but it is almost unknown to tourists. TODO (project team): I could not find a reliable source with the exact location, height or route. Do not publish this place until you have confirmed it with locals or the Dhalai tourism office.",
-    highlights: ["Waterfall", "Very quiet"], howToReach: "TODO: add directions.", tips: "Confirm access and safety with locals before going." },
-
-  /* ---------- SOUTH TRIPURA ---------- */
+  
   { id: "sakyamuni-pagoda", name: "Sakyamuni World Peace Pagoda", district: "South Tripura (Belonia)", category: "Religious", lat: 23.25, lng: 91.46, underrated: true, // VERIFY coordinates and district
     popularity: 0.12, peakHour: 10, spread: 3, open: "06:00", close: "17:00", duration: 60, fee: "Free", bestSeason: "October to March", // VERIFY
     tagline: "A Buddhist pagoda dedicated to peace and the teachings of the Buddha.",

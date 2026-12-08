@@ -55,7 +55,7 @@ function districtsOf(list) {
 const districtList = () => { const order = STATES[state.state] || []; return [...order, ...districtsOf(inState()).filter((d) => !order.includes(d))]; };
 const noPlacesMsg = (d) => `<div class="empty">No places have been added for <b>${esc(d)}</b> yet. They will appear here once they are added to the data files.</div>`;
 const groupByDistrict = (list) => districtsOf(list).map((d) => ({ district: d, places: list.filter((p) => loc(p).district === d) }));
-const stateSelect = () => `<label class="f statesel"><span>State</span><select id="stateSel" aria-label="State"><option>${esc(state.state)}</option>${COMING.map((c) => `<option disabled>${esc(c)} (coming in Semester 8)</option>`).join("")}</select></label>`;
+const stateSelect = () => `<label class="f statesel"><span>State</span><select id="stateSel" aria-label="State"><option>${esc(state.state)}</option>${COMING.map((c) => `<option disabled>${esc(c)} (coming soon)</option>`).join("")}</select></label>`;
 const chipRow = (attr, items, cur) => items.map(([v, l]) => `<button type="button" class="chip ${cur === v ? "on" : ""}" data-${attr}="${esc(v)}">${esc(l)}</button>`).join("");
 
 /* ---------- banners: real photo if present, otherwise an illustration ----------
@@ -148,7 +148,7 @@ function pageHome() {
     <div class="hero-shade"></div>
     <div class="wrap hero-copy">
       <div class="tagline"><span>Predict crowds</span>&rarr;<span>Plan better</span>&rarr;<span>Explore more</span>&rarr;<span>Discover underrated places</span></div>
-      <h1>Visit Tripura smarter,<br>skip the queues.</h1>
+      <h1>Visit the Northeast smarter,<br>skip the queues.</h1>
       <p class="lead">Tell us your date and free time. We predict how crowded each place will be, build a trip plan that fits opening hours and travel time, and point you to quiet hidden gems nearby.</p>
       <div class="hero-actions"><a class="btn" href="#/plan">Plan my trip</a><a class="btn ghost light" href="#/explore">Explore places</a></div>
     </div>
@@ -487,13 +487,14 @@ function render(keep) {
   const routes = {
     "": [pageHome, afterHome], explore: [pageExplore, afterExplore], place: [() => pagePlace(arg), () => afterPlace(arg)], plan: [pagePlan, afterPlan],
     trip: [() => pageTrip(arg), () => afterTrip(arg)], trips: [pageTrips], feedback: [() => pageFeedback(arg), () => afterFeedback(arg)], admin: [pageAdmin, afterAdmin],
-    hiking: [pageHiking, afterHiking], fast: [() => pageFast(arg), () => afterFast(arg)], ftpass: [() => pageFtPass(arg), () => afterFtPass(arg)]
+    search: [() => pageSearch(arg), () => afterSearch(arg)], hiking: [pageHiking, afterHiking], fast: [() => pageFast(arg), () => afterFast(arg)], ftpass: [() => pageFtPass(arg), () => afterFtPass(arg)]
   };
-  const r = routes[page] || routes[""];
+    const r = guardRoute(page) || routes[page] || routes[""];
   app.innerHTML = r[0]();
   if (r[1]) r[1]();
   document.querySelectorAll("#nav a").forEach((a) => a.classList.toggle("on", a.dataset.p === (page === "place" ? "explore" : page === "trip" || page === "feedback" || page === "ftpass" ? "trips" : page === "fast" ? "explore" : page)));
   $("#simBanner").hidden = !state.sim;
+  authBar();
   if (!keep) window.scrollTo(0, 0);
 }
 

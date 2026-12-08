@@ -222,3 +222,18 @@ label.keep input{width:auto;margin-top:5px}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
 .vph{border:1px solid #e3e0d6;border-radius:12px;overflow:hidden;background:#fff}.vph img{width:100%;height:150px;object-fit:cover;display:block}.vph div{padding:10px}
 .banner.big .star{position:absolute;right:12px;top:12px}
+/* ===== login ===== */
+.authbox{display:flex;align-items:center;gap:8px;margin-left:12px;white-space:nowrap}
+.phone{display:flex;align-items:center;gap:8px}.phone span{font-weight:600}
+.demo-otp{background:#fff7e6;border:1px dashed #c8a24a;border-radius:10px;padding:10px;margin:10px 0}
+button[disabled]{opacity:.5;cursor:not-allowed}
+/* ===== search ===== */
+.searchbox{position:relative;flex:1 1 220px;max-width:320px}
+.searchbox input{width:100%;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font:inherit;font-size:.92rem}
+.sugg{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.18);overflow:hidden;z-index:40}
+.sugg a{display:flex;flex-direction:column;gap:2px;padding:9px 14px;text-decoration:none;color:var(--ink);border-bottom:1px solid #f0e9d8}
+.sugg a span{font-size:.8rem;color:var(--muted)}
+.sugg a:hover,.sugg a.on{background:#efe6d2}
+.sugg a.all{color:var(--green);font-weight:600;border-bottom:0}
+.sugg .none{padding:12px 14px;color:var(--muted)}
+.sugg[hidden]{display:none}
